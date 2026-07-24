@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+nlp_venv/
+.env/
+.env
+cache/
+# Logs
+*.log
+
+# JSON secrets
+*.json
+
+# Credentials folder
+credentials/
+venv/
+
+# Node.js
+node_modules/
+dist/
+
+# VS Code
+.vscode/
+
+# Environment files in any folder
+**/.env
+**/.env.*
